@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-03-17T20:33:38.477Z",
+    "votes": [],
+    "previousHash": "0",
+    "nonce": 79076,
+    "hash": "00007ed6bc4ca4ed6c910f3c8242c9373e581ace4dc1717fb93c279d6594ee01"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-03-17T20:33:44.135Z",
+    "votes": [
+      {
+        "electionId": "69b9b4484e6d10c699d4bab3",
+        "candidateId": "c1",
+        "voterHash": "e67d21785051a248c67f1c2755acbd028383c21a4eba132465a0e18a50961434",
+        "timestamp": "2026-03-17T20:33:44.135Z"
+      },
+      {
+        "type": "reward",
+        "minerAddress": "server_miner",
+        "amount": 1
+      }
+    ],
+    "previousHash": "00007ed6bc4ca4ed6c910f3c8242c9373e581ace4dc1717fb93c279d6594ee01",
+    "nonce": 69597,
+    "hash": "000040ec7f62b20dbb5d207d51781c5c0c3492e30422df9f44c774ab18b2e308"
+  }
+]
